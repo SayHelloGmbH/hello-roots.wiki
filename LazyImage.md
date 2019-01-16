@@ -1,11 +1,23 @@
-The `LazyImage` class creates images in a range of resolutions and loads the appropriate one for the current screen resolution using `srcset` and JavaScript (for lazy loading).
+The `LazyImage` class creates images in a range of resolutions and loads the appropriate one for the current screen resolution using `srcset` and JavaScript (for lazy loading). JavaScript automatically adjusts and updates the `sizes` attribute when the window is resized, so that the correct image for the current screen size is loaded.
 
 It automatically generates all of the necessary images on the first page request, if they don't already exist, so make sure that you view the page before publishing it for the first time.
 
 ## Generated HTML
 
 ```html
-<figure class="lazyimage" style="background-color: transparent"><img class="lazyimage__preview" src="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-30x16-q30.jpg" scale="0"><img width="568" height="309" alt="" class="lazyimage__image lazyautosizes lazyimage__image--lazyloaded" data-sizes="auto" src="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-30x16-q30.jpg" data-srcset="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-568x309.jpg 568w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-320x174.jpg 320w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-160x87.jpg 160w" scale="0" sizes="568px" srcset="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-568x309.jpg 568w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-320x174.jpg 320w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-160x87.jpg 160w"><noscript><img width='568' height='309' alt='' src='https://www.example.hello/wp-content/uploads/2019/01/DSC05622-568x309.jpg' srcset='https://www.example.hello/wp-content/uploads/2019/01/DSC05622-568x309.jpg 568w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-320x174.jpg 320w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-160x87.jpg 160w'/></noscript></figure>
+<figure class="lazyimage" style="background-color: transparent">
+	<img class="lazyimage__preview" src="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-30x16-q30.jpg" scale="0">
+	<img width="568" height="309" alt="" class="lazyimage__image lazyautosizes lazyimage__image--lazyloaded" 
+		data-sizes="auto" 
+		src="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-30x16-q30.jpg" 
+		data-srcset="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-568x309.jpg 568w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-320x174.jpg 320w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-160x87.jpg 160w"
+		scale="0"
+		sizes="568px"
+		srcset="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-568x309.jpg 568w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-320x174.jpg 320w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-160x87.jpg 160w">
+	<noscript>
+		<img width='568' height='309' alt='' src='https://www.example.hello/wp-content/uploads/2019/01/DSC05622-568x309.jpg' srcset='https://www.example.hello/wp-content/uploads/2019/01/DSC05622-568x309.jpg 568w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-320x174.jpg 320w, https://www.example.hello/wp-content/uploads/2019/01/DSC05622-160x87.jpg 160w'/>
+	</noscript>
+</figure>
 ```
 
 ## Usage
