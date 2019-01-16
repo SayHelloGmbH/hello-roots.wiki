@@ -4,6 +4,8 @@ It automatically generates all of the necessary images on the first page request
 
 ## Generated HTML
 
+If you want a complete HTML snippet including responsive background images, use `$image = $image_object->get_image(true);` (passing `true` as an attribute) in the examples below.
+
 ```html
 <figure class="lazyimage" style="background-color: transparent">
 	<img class="lazyimage__preview" src="https://www.example.hello/wp-content/uploads/2019/01/DSC05622-30x16-q30.jpg" scale="0">
@@ -22,7 +24,7 @@ It automatically generates all of the necessary images on the first page request
 
 ## Usage
 
-You can pass an ID or (e.g.) an ACF Image Object (`array`) as the first constructor argument when initialising the LazyImage object. 
+You can pass an ID or (e.g.) an ACF Image Object (`array`) as the first constructor argument when initialising the LazyImage object.
 
 ## With a Post Attachment
 
