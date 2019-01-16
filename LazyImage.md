@@ -22,7 +22,7 @@ It automatically generates all of the necessary images on the first page request
 
 ## Usage
 
-You can pass an ID or (e.g.) an ACF Image Object (array) as the first constructor argument when initialising the LazyImage object. 
+You can pass an ID or (e.g.) an ACF Image Object (`array`) as the first constructor argument when initialising the LazyImage object. 
 
 ## With a Post Attachment
 
