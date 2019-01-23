@@ -15,7 +15,7 @@ As example, if you use a `Modernizr` test in `.build/assets/scripts/ui/main.js`:
 
 ```
 if (!Modernizr.objectfit) {
-	console.log('Say Hello');
+   console.log('Say Hello');
 }
 ```
 
