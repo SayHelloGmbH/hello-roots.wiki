@@ -12,7 +12,7 @@ if (!Modernizr.objectfit) {
 }
 ```
 
-The following file will be created: `assets/scripts/modernizr/ui-modernizr.js`.
+The following file will be created: `assets/scripts/modernizr/ui-modernizr.min.js`.
 
 The `Modernizr` files for the default `hello-roots` script folders (`admin`, `tinymce`, `ui`) will be enqueued automatically if exist. If you use a custom script folder, you have to enqueue the corresponding `Modernizr` file manually.
 
