@@ -1,6 +1,6 @@
 
 
-You can share any local project on your machine within your network with the `serve` task.
+You can share any local project within your network with the `serve` task.
 
 ```
 gulp serve --yourlocaldomain.local
