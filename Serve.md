@@ -12,6 +12,4 @@ gulp serve --yourlocaldomain.local
 * [yargs](https://www.npmjs.com/package/yargs)
 
 ### Related
-* [ngrok](https://ngrok.com/)
-
-Use `ngrok` while running the `serve` task to share your project outside your network. Run `ngrok http 9090`.
+* [ngrok](https://ngrok.com/) -- use `ngrok` while running the `serve` task to share your project outside your network. Run `ngrok http 9090`.
