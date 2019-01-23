@@ -1,6 +1,9 @@
+### Usage
 ```
 gulp modernizr
 ```
+
+### Description
 
 Running the `Modernizr` task will search for tests in your script files and generates a script file with the `Modernizr` test.
 
