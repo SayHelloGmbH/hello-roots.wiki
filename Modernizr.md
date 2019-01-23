@@ -1,11 +1,8 @@
-### Usage
+Running the `Modernizr` task will search for tests in your script files and generates a script file with the `Modernizr` test.
+
 ```
 gulp modernizr
 ```
-
-### Description
-
-Running the `Modernizr` task will search for tests in your script files and generates a script file with the `Modernizr` test.
 
 The task will check all `.js` files in each folder in `.build/assets/scripts/`. If it finds a test in one of those files, it will generate a file into `assets/scripts/modernizr/`, prefixed with the folder name.
 
