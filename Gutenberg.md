@@ -1,0 +1,47 @@
+This Theme supports the WordPress Gutenberg Editor and comes with a pre-defined set of customizable features and functions.
+
+## Theme colours
+
+You can customize the colour palette in the editor using the following code. It loads the colours defined in _assets/settings.json_ and makes them available as a colour palette.
+
+Run this using the `after_setup_theme` hook.
+
+```php
+/**
+ * Read in the colors array from the settings.json file
+ * and add these colors to the Gutenberg color palette
+ * @return void
+ */
+public function getSettingsColors()
+{
+    add_theme_support('disable-custom-colors');
+
+	$path = trailingslashit(get_template_directory()) . 'assets/settings.json';
+	if (!is_file($path)) {
+		return false;
+	}
+
+	$settings = file_get_contents($path);
+
+	if (is_string($settings) && !empty($settings)) {
+		$settings = json_decode($settings, true);
+		if (isset($settings['theme_colors'])) {
+			$colors = [];
+
+			foreach ($settings['theme_colors'] as $color_key => $color) {
+				foreach ($color as $variation_key => $variation) {
+					$colors[] = [
+						'name' => implode(' ', [ucfirst($color_key), $variation_key]),
+						'slug' => implode(' ', [$color_key, $variation_key]),
+						'color' => $color[$variation_key]
+					];
+				}
+			}
+
+			if (!empty($colors)) {
+				add_theme_support('editor-color-palette', $colors);
+			}
+		}
+	}
+}
+```
