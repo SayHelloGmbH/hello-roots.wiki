@@ -51,5 +51,10 @@ if ($acf_image = get_field('image', $post_id) {
 * Customize the `ls_sizes` array using [the `lazy_sizes_size` filter](https://github.com/SayHelloGmbH/hello-roots/blob/master/src/Vendor/LazyImage.php#L41). This determines which breakpoint sizes are used by the script to generate images.
 * The key of each entry is not used by the script and is purely used for ease of reference during development.
 * Calling the image script using e.g. `window` will refer to the size defined by `add_image_size` and generate images for each breakpoint defined in the `ls_sizes` array using the appropriate aspect ratio. If the size you've passed in is not defined using `add_image_size`, the generated images will be scaled down using the aspect ratio of the original image.
-* If you need to have access to a version of the image which has been cropped (e.g. `panorama` in 3:1 format), use `add_image_size('panorama', 1440, 480, true);` and then call the script using the `panorama` key.
-* Continuing the example of `panorama`: because so many screens use retina resolution, the browser will try to load an image at 2880px (1440px x 2). If you need the image to be precisely 2x resolution (or don't want the full resolution JPG at e.g. 4000px!) then define a `ls_size` for both 1400px *and* 2880px.
+* If you need to have access to a version of the image which has been cropped (e.g. `panorama` in 3:1 format), use `add_image_size('panorama', 1440, 480, true);` and then call the script using the `panorama` key. Add the 1440px size to the `ls_sizes` array so that this size is available to the generated `srcset`. (And, if you're using the code through our Gutenberg React script, in the REST API response.)
+
+### Beware retina screens!
+
+If an image isn't available at the precise size of the element, the browser will attempt to load the next largest size. E.g. if there is no image available at 1440px, a 1600px image will be loaded.
+
+*However*, if the visitor is looking at the site using a retina-capable screen (2x or 3x resolution), the browser will attempt to find and use an image at 2880px. If it doesn't find one, then the browser will load the next largest size of that image. This is often the original JPG in full resolution, so if the original is 6000px wide, that's the file it will load!
