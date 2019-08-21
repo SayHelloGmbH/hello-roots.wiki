@@ -73,6 +73,6 @@ Using the `panorama` example, we therefore recommend defining sizes in the `ls_s
 
 #### Panorama image for output at 1280px x 320px incl. retina
 
-* `add_image_size('panorama', 1280*2, 640, true);`
+* `add_image_size('panorama', 1280*2, 640, true); // crop`
 * Add `$ls_sizes['panorama_1x'] = '1280';` and `$ls_sizes['panorama_2x'] = '2560';`
 * Call in Gutenberg using `getLazySrcs(image.id, 'panorama').then(image => this.props.setAttributes({image}));`
