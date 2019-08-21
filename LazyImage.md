@@ -57,6 +57,6 @@ if ($acf_image = get_field('image', $post_id) {
 
 If an image isn't available at the precise size of the element, the browser will attempt to load the next largest size. E.g. if there is no image available at 1440px, a 1600px image will be loaded.
 
-*However*, if the visitor is looking at the site using a retina-capable screen (2x or 3x resolution), the browser will attempt to find and use an image at 2880px. If it doesn't find one, then the browser will load the next largest size of that image. This is often the original JPG in full resolution, so if the original is 6000px wide, that's the file it will load!
+**However**, if the visitor is looking at the site using a retina-capable screen (2x or 3x resolution), the browser will attempt to find and use an image at 2880px. If it doesn't find one, then the browser will load the next largest size of that image. This is often the original JPG in full resolution, so if the original is 6000px wide, that's the file it will load!
 
-Using the `panorama` example, we therefore recommend defining sizes in the `ls_sizes` array for both 1x *and* 2x resolution. (1400px and 2880px.)
+Using the `panorama` example, we therefore recommend defining sizes in the `ls_sizes` array for both 1x **and** 2x resolution. (1400px and 2880px.)
