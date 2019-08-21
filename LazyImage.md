@@ -51,8 +51,9 @@ if ($acf_image = get_field('image', $post_id) {
 **The default `srcset` will contain all available default image sizes. Using `LazyImage` will add more sizes. Therefore, set the standard `post_thumbnail`, `medium` and `large` sizes before adding your custom sizes.**
 
 * Customize the `ls_sizes` array using [the `lazy_sizes_size` filter](https://github.com/SayHelloGmbH/hello-roots/blob/master/src/Vendor/LazyImage.php#L41). This determines which breakpoint sizes are used by the script to generate images.
-* Calling the image script using e.g. `window` will refer to the size defined by `add_image_size` and generate images for each breakpoint defined in the `ls_sizes` array using the appropriate aspect ratio. 
-* The size you call **must** be available as a [registered image size](https://developer.wordpress.org/reference/functions/add_image_size/). If it's a custom size, make sure it's defined using `add_image_size`. If you're not sure which sizes already exist, dump the result of [`get_intermediate_image_sizes()`](https://codex.wordpress.org/Function_Reference/get_intermediate_image_sizes).
+* Calling the image script using e.g. `window` will refer to the size defined by `add_image_size` and generate images for each breakpoint defined in the `ls_sizes` array using the appropriate aspect ratio.
+* The size you call **must** be available as a [registered image size](https://developer.wordpress.org/reference/functions/add_image_size/). If it's a custom size, make sure it's defined using `add_image_size` at the largest possible size which you want output on the website. (Including retina sizes if appropriate.
+* If you're not sure which sizes already exist, dump the result of [`get_intermediate_image_sizes()`](https://codex.wordpress.org/Function_Reference/get_intermediate_image_sizes).
 
 ### Beware retina screens!
 
@@ -61,3 +62,10 @@ If an image isn't available at the precise size of the element, the browser will
 **However**, if the visitor is looking at the site using a retina-capable screen (2x or 3x resolution), the browser will attempt to find and use an image at 2880px. If it doesn't find one, then the browser will load the next largest size above 2880px. This is often the original JPG in full resolution, so if the original is 6000px wide, that's the file it will load!
 
 Using the `panorama` example, we therefore recommend defining sizes in the `ls_sizes` array for both 1x **and** 2x resolution. (1400px and 2880px.)
+
+### Examples
+
+#### Panorama image for output at 1280px x 320px incl. retina
+
+* `add_image_size('panorama', 1280*2, 640, true);`
+* Add `$ls_sizes['panorama_1x'] = '1280';` and `$ls_sizes['panorama_2x'] = '2560';`
