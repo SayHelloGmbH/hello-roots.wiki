@@ -50,7 +50,7 @@ if ($acf_image = get_field('image', $post_id) {
 
 **The default `srcset` will contain all available default image sizes. Using `LazyImage` will add more sizes. Therefore, set the standard `post_thumbnail`, `medium` and `large` sizes before adding your custom sizes.**
 
-Calling a size from Gutenberg using e.g. `medium` @ 3:2 will still deliver all sizes at 3:2 - not just sizes smaller than the one defined by `medium`.
+Calling a size from Gutenberg using an un-cropped image size - e.g. `medium` - will still deliver **all sizes** up to the full resolution, not just sizes smaller than the one defined by `medium`.
 
 ### Defining sizes
 
@@ -69,13 +69,17 @@ Using the `panorama` example, we therefore recommend defining sizes in the `ls_s
 
 ### Examples
 
-#### Uncropped landscape image image for output at 700px width, ignoring retina
+#### Uncropped landscape image image for output at 700px x 468px, ignoring retina
 
-* `add_image_size('landscape700', 700, 9999, false); // do not crop`
+This will not return any sizes larger than 700px.
+
+* `add_image_size('landscape700', 700, 468, true); // do not crop`
 * Add `$ls_sizes['landscape700'] = '700';`
 * Call in Gutenberg using `getLazySrcs(image.id, 'landscape700').then(image => this.props.setAttributes({image}));`
 
 #### Panorama image for output at 1280px x 320px incl. retina
+
+This will not return any sizes larger than 2560px.
 
 * `add_image_size('panorama', 1280*2, 640, true); // crop`
 * Add `$ls_sizes['panorama_1x'] = '1280';` and `$ls_sizes['panorama_2x'] = '2560';`
