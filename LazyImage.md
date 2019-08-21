@@ -65,6 +65,11 @@ Using the `panorama` example, we therefore recommend defining sizes in the `ls_s
 
 ### Examples
 
+#### Uncropped landscape image image for output at 700px width, ignoring retina
+
+* `add_image_size('landscape700', 700, 9999, false); // do not crop`
+* Add `$ls_sizes['landscape700'] = '700';`
+
 #### Panorama image for output at 1280px x 320px incl. retina
 
 * `add_image_size('panorama', 1280*2, 640, true);`
