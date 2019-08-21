@@ -50,6 +50,10 @@ if ($acf_image = get_field('image', $post_id) {
 
 **The default `srcset` will contain all available default image sizes. Using `LazyImage` will add more sizes. Therefore, set the standard `post_thumbnail`, `medium` and `large` sizes before adding your custom sizes.**
 
+Calling a size from Gutenberg using e.g. `medium` @ 3:2 will still deliver all sizes at 3:2 - not just sizes smaller than the one defined by `medium`.
+
+### Defining sizes
+
 * Customize the `ls_sizes` array using [the `lazy_sizes_size` filter](https://github.com/SayHelloGmbH/hello-roots/blob/master/src/Vendor/LazyImage.php#L41). This determines which breakpoint sizes are used by the script to generate images.
 * Calling the image script using e.g. `window` will refer to the size defined by `add_image_size` and generate images for each breakpoint defined in the `ls_sizes` array using the appropriate aspect ratio.
 * The size you call **must** be available as a [registered image size](https://developer.wordpress.org/reference/functions/add_image_size/). If it's a custom size, make sure it's defined using `add_image_size` at the largest possible size which you want output on the website. (Including retina sizes if appropriate.
