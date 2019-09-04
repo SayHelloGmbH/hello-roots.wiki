@@ -1,23 +1,31 @@
 ## Alternative color calculation function
 
-The following alternative color calculation adds `!important` in the editor context, in order to work around a very specific CSS rule generated through the [gulp-editor-styles](https://www.npmjs.com/package/gulp-editor-styles) technique.
-
 ```scss
 /**
  * This function returns the color marked with !important
  * in the edit context, in order to override some specific
  * Gutenberg default styles.
- * It also provides the option to call c(inherit) (for the 
- * same reasons), without defining 'inherit' in your 
- * settings.json file.
+ * It also provides the option to call c(inherit) or 
+ * c(transparent) (for the same reasons), without defining 
+ * these keywords in your settings.json file.
  */
 @function color($color: text, $tone: 'base') {
-	@if $color == 'inherit' {
-		@if $context == 'edit' {
+	@if $color == inherit {
+		@if $context == edit {
 			@return inherit !important;
 		} @else {
 			@return inherit;
 		}
+
+	} @else 
+	if $color == transparent {
+		// RGBA because of freaky Safari on iOS
+		@if $context == 'edit' {
+			@return rgba(0,0,0,0) !important;
+		} @else {
+			@return rgba(0,0,0,0);
+		}
+
 	} @else {
 
 		@if map-has-key($theme_colors, $color) {
