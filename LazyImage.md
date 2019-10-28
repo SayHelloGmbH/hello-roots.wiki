@@ -81,6 +81,6 @@ This will not return any sizes larger than 700px.
 
 This will not return any sizes larger than 2560px.
 
-* `add_image_size('panorama', 1280*2, 640, true); // crop`
+* `add_image_size('panorama', 1280*2, 640*2, true); // crop`
 * Add `$ls_sizes['panorama_1x'] = '1280';` and `$ls_sizes['panorama_2x'] = '2560';`
 * Call in Gutenberg using `getLazySrcs(image.id, 'panorama').then(image => this.props.setAttributes({image}));`
