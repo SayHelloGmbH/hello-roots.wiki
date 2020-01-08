@@ -1,4 +1,4 @@
-If you are using Theme Options in a multilingual environment through a plugin like Polylang, you'll need to ensure that the option values are saved and fetched with an appropriate language suffix.
+If you are using Theme Options in a multilingual environment through a plugin like Polylang, you'll need to ensure that the option values are saved and fetched with an appropriate language prefix.
 
 ## With Polylang
 
