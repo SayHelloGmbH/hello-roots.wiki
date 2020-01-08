@@ -8,6 +8,7 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 
 * [[CSS]]
 * [[LazyImage]]
+* [[Multilingual Theme Options with ACF]]
 
 ## Gulp Tasks
 
