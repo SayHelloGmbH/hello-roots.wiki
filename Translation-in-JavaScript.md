@@ -13,6 +13,7 @@ The Webpack build process uses `wp.i18n` as an external dependency, which ensure
 
 ## How to proceed
 
-1. Update the POT file so that it contains all of the strings in the Theme. You can do this using Loco Translate (Edit Template), or by using the WP CLI command `wp i18n make-pot ./ languages/sht-de_DE.po` in the root directory of the Theme. (This command creates both the POT file and the indicated PO file at the same time.)
-2. Make sure that the PO file is up-to-date. If the PO file contains no translations, no JSON file will be created.
-3. Run `wp i18n make-json languages/sht-de_DE.po --no-purge` in the root directory of the Theme. This will generate the file _sht-de_DE-739d784e82179214dfd2a6c345374e30.json_, which is loaded using the `wp_set_script_translations` function in the Gutenberg Package.
+1. Create a **POT** file using the WP CLI command `wp i18n make-pot . languages/sht.pot --domain=sht --package-name=sht`.
+2. Create a **PO** file using the WP CLI command `wp i18n make-pot . languages/sht-de_DE_formal.po --domain=sht --package-name=sht`. Use the correct language code for the project.
+3. Make sure that the PO file is up-to-date. If the PO file contains no translations, no JSON file will be created.
+4. Run `wp i18n make-json languages/sht-de_DE_formal.po --no-purge` in the root directory of the Theme. This will generate the file _sht-de_DE-739d784e82179214dfd2a6c345374e30.json_, which is loaded using the `wp_set_script_translations` function in the Gutenberg Package.
