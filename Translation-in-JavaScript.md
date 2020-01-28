@@ -4,9 +4,9 @@ This method isn't used for the remaining front-end JavaScript, but just for the 
 
 ## How does that work?
 
-The Webpack build process uses `wp.i18n` as an external dependency, which ensures that functions like `__()` remain in the generated _blocks.js_ file. The WP CLI command make-pot reads all the .js files in the project and builds a JSON file in the languages directory, which the Editor then reads in.
+The Webpack build process uses `wp.i18n` as an external dependency, which ensures that functions like `__()` remain in the generated _blocks.js_ file. The WP CLI command `make-pot` reads all the .js files in the project and builds a JSON file in the languages directory, which the Editor then reads in.
 
-## Catches
+## Important
 
 * Don't save strings generated in this way to the database using the block's `save` function. Otherwise, the content will be saved in whichever language the current user has set, and not necessarily the language which appears on the front-end of the website.
 * The process of creating the JSON file is currently manual and requires the use of WP CLI. Future versions of Loco Translate are likely to improve on this process.
