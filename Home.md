@@ -3,6 +3,7 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 ## Features
 
 * [[Gutenberg]]
+* [[Translation in JavaScript]]
 
 ## Techniques
 
