@@ -17,3 +17,8 @@ The Webpack build process uses `wp.i18n` as an external dependency, which ensure
 2. Create a **PO** file using the WP CLI command `wp i18n make-pot . languages/sht-de_DE_formal.po --domain=sht --package-name=sht`. Use the correct language code for the project.
 3. Translate the strings and save the PO file. If the PO file contains no translations, no JSON file will be created in the next step.
 4. Run `wp i18n make-json languages/sht-de_DE_formal.po --no-purge` in the root directory of the Theme. This will generate the file _sht-de_DE-739d784e82179214dfd2a6c345374e30.json_, which is loaded using the `wp_set_script_translations` function in the Gutenberg Package.
+
+## Helpful links
+
+* [Gutenberg Blöcke übersetzen](https://krautpress.de/2020/gutenberg-bloecke-uebersetzen/)
+* [Webpack dependency extraction plugin](https://github.com/WordPress/gutenberg/tree/master/packages/dependency-extraction-webpack-plugin) - recommended by Pascal Birchler, for future implementation.
