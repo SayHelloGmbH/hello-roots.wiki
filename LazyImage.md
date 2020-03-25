@@ -48,6 +48,8 @@ if ($acf_image = get_field('image', $post_id) {
 
 ## Defining sizes for your Theme
 
+_TLDR; ls_sizes for breakpoints, add_image_size for image formats (incl. crop)_
+
 **The default `srcset` will contain all available default image sizes. Using `LazyImage` will add more sizes. Therefore, set the standard `post_thumbnail`, `medium` and `large` sizes before adding your custom sizes.**
 
 Calling a size from Gutenberg using an un-cropped image size - e.g. `medium` - will still deliver **all sizes** up to the full resolution, not just sizes smaller than the one defined by `medium`.
