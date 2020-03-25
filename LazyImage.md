@@ -73,7 +73,7 @@ Using the `panorama` example, we therefore recommend defining sizes in the `ls_s
 
 This will not return any sizes larger than 700px.
 
-* `add_image_size('landscape700', 700, 468, true); // do not crop`
+* `add_image_size('landscape700', 700, 468, true); // crop`
 * Add `$ls_sizes['landscape700'] = '700';`
 * Call in Gutenberg using `getLazySrcs(image.id, 'landscape700').then(image => this.props.setAttributes({image}));`
 
