@@ -54,8 +54,8 @@ Calling a size from Gutenberg using an un-cropped image size - e.g. `medium` - w
 
 ### Defining sizes
 
-* Customize the `ls_sizes` array using [the `lazy_sizes_size` filter](https://github.com/SayHelloGmbH/hello-roots/blob/master/src/Vendor/LazyImage.php#L41). This determines which breakpoint sizes are used by the script to generate images.
-* Calling the image script using e.g. `window` will refer to the size defined by `add_image_size` and generate images for each breakpoint defined in the `ls_sizes` array using the appropriate aspect ratio.
+* Customize the `ls_sizes` array using [the `lazy_sizes_size` filter](https://github.com/SayHelloGmbH/hello-roots/blob/master/src/Vendor/LazyImage.php#L41). This determines which **breakpoint** sizes are used by the script to generate images. For example, `desktop`, `laptop`, `tablet_landscape`, `tablet`, `phablet`, `mobile`.
+* Calling the image script using e.g. `panorama` will refer to the size defined by `add_image_size` and generate images for each breakpoint defined in the `ls_sizes` array using the appropriate aspect ratio.
 * The size you call **must** be available as a [registered image size](https://developer.wordpress.org/reference/functions/add_image_size/). If it's a custom size, make sure it's defined using `add_image_size` at the largest possible size which you want output on the website. (Including retina sizes if appropriate.
 * If you're not sure which sizes already exist, dump the result of [`get_intermediate_image_sizes()`](https://codex.wordpress.org/Function_Reference/get_intermediate_image_sizes).
 
