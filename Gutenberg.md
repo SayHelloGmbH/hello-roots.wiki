@@ -8,13 +8,13 @@ Run this using the `after_setup_theme` hook from within the **Gutenberg** Packag
 
 ```php
 /**
- * Read in the colors array from the settings.json file
+ * Read in the gutenberg_colors array from the settings.json file
  * and add these colors to the Gutenberg color palette
  * @return void
  */
-public function getSettingsColors()
+public function colorPalette()
 {
-    add_theme_support('disable-custom-colors');
+	add_theme_support('disable-custom-colors');
 
 	$path = trailingslashit(get_template_directory()) . 'assets/settings.json';
 	if (!is_file($path)) {
@@ -31,8 +31,8 @@ public function getSettingsColors()
 			foreach ($settings['gutenberg_colors'] as $color_key => $color) {
 				foreach ($color as $variation_key => $variation) {
 					$colors[] = [
-						'name' => implode(' ', [ucfirst($color_key), $variation_key]),
-						'slug' => implode(' ', [$color_key, $variation_key]),
+						'name' => $variation_key === 'base' ? ucfirst($color_key) : implode(' ', [ucfirst($color_key), $variation_key]),
+						'slug' => $variation_key === 'base' ? $color_key : implode(' ', [$color_key, $variation_key]),
 						'color' => $color[$variation_key]
 					];
 				}
