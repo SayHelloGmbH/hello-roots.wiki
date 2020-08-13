@@ -71,3 +71,7 @@ public function colorPickerPalette()
 }
 
 ```
+
+## Result
+
+![ACF color palette](./colorPickerPalette.jpg)
