@@ -5,6 +5,10 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 * [[Gutenberg]]
 * [[Translation in JavaScript]]
 
+## Settings
+
+* [[Custom ACF colors]]
+
 ## Techniques
 
 * [[CSS]]
