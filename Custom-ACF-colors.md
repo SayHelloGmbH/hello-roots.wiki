@@ -4,7 +4,7 @@ that they match the Theme colors. This can easily be achieved by adding a set of
 [settings.json](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json) file 
 and then pulling them in using ACF's [acf/input/admin_footer hook](https://www.advancedcustomfields.com/resources/acf-input-admin_footer/).
 
-We use the *acf_colors* set and not the *gutenberg_colors* set because the ACF color palette 
+We use the `acf_colors` set and not the `gutenberg_colors` set because the ACF color palette 
 is difficult to use if there are more than 6-8 colors. The native Gutenberg color picker can 
 handle many more colors, which is better suited for e.g. a range of pre-defined grayscale tones.
 
