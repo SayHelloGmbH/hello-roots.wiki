@@ -3,6 +3,30 @@
 The SCSS compilation process reads in the colors defined in the [settings file](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json#L2) and 
 automatically generates a range of CSS variables for use in the Theme CSS. 
 
+### Theme colors
+
+The colors from `theme_colors` generate CSS variables (like `--color-red`) for use when programming the CSS.
+
+```css
+:root {
+	--color-red: #da0201;
+	--color-red-dark: #a60000;
+}
+```
+
+### Gutenberg colors
+
+The colors from `gutenberg_colors` generate class names and CSS variable assignments, so 
+that they apply to elements colored by manual changes in the editor.
+
+```css
+.has-red-color {
+	color: var(--color-red);
+}
+```
+
+### Code and the cascade
+
 This code is in the [_trumps/_colors.scss](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_trumps/_colors.scss) 
 file because the class names like `.has-red-color` have to be at the 
 bottom of the cascade in the generated CSS file. This is because these class 
