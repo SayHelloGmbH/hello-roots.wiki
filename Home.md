@@ -7,6 +7,7 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 
 ## Settings
 
+* [[Gutenberg color palette]]
 * [[Custom ACF colors]]
 
 ## Techniques
