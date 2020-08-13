@@ -1,0 +1,61 @@
+## Colors
+
+The SCSS compilation process reads in the colors defined in the [settings file](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json#L2) and 
+automatically generates a range of CSS variables for use in the Theme CSS. 
+
+This code is in the [_trumps/_colors.scss](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_trumps/_colors.scss) 
+file because the class names like `.has-red-color` have to be at the 
+bottom of the cascade in the generated CSS file. This is because these class 
+names are implemented when the editor has manually selected a color for an 
+element, so they have to override the “standard” color.
+
+## Generated CSS
+```css
+.wp-block-example {
+	&__title {
+		color: var(--color-black);
+	}
+}
+
+/* This takes priority because it's further down the cascade. */
+.has-red-color {
+	color: var(--color-red);
+}
+```
+
+## assets.json
+```json
+"theme_colors": {
+	"red": {
+		"base": "#da0201",
+		"dark": "#a60000"
+	},
+	"yellow": {
+		"base": "#f9ca32",
+		"dark": "#c7a228"
+	},
+	"green": {
+		"base": "#338f5d",
+		"dark": "#215c3b"
+	},
+	"blue": {
+		"base": "#4665b0",
+		"dark": "#32487d"
+	},
+	"black": {
+		"base": "#000",
+		"ghost10": "rgba(0,0,0,.1)"
+	},
+	"gray": {
+		"xdark": "#222",
+		"dark": "#333",
+		"mid": "#666",
+		"light": "#999",
+		"xlight": "#f0f0f0"
+	},
+	"white": {
+		"base": "#fff",
+		"ghost10": "rgba(255,255,255,.1)"
+	}
+},
+```
