@@ -61,7 +61,6 @@ public function colorPickerPalette()
 			(function($) {
 				acf.add_filter("color_picker_args", function( args, $field ){
 					args.palettes = [%s];
-					console.log(args);
 					return args;
 				});
 			})(jQuery);
@@ -71,7 +70,3 @@ public function colorPickerPalette()
 }
 
 ```
-
-## Result
-
-![ACF color palette](./colorPickerPalette.jpg)
