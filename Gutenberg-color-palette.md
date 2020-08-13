@@ -1,7 +1,7 @@
 It usually makes sense to customise the pre-defined colors in the Gutenberg color pickers
 so that they match the Theme colors. This can easily be achieved by adding a set of colors to the 
 [settings.json](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json) file 
-and then pulling them in using the editor-color-palette in Theme supports.
+and then pulling them in using the `editor-color-palette` featured in Theme supports.
 
 (For customisation of the ACF color picker, see [[Custom ACF colors]].)
 
