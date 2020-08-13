@@ -7,35 +7,21 @@ and then pulling them in using ACF's [acf/input/admin_footer hook](https://www.a
 ## assets.json
 ```json
 "acf_colors": {
-	"red": {
-		"base": "#da0201"
-	},
-	"yellow": {
-		"base": "#f9ca32"
-	},
-	"green": {
-		"base": "#338f5d"
-	},
-	"blue": {
-		"base": "#4665b0"
-	},
-	"black": {
-		"base": "#000"
-	},
-	"gray": {
-		"base": "#7e7777"
-	},
-	"white": {
-		"base": "#fff"
-	}
+	"red": "#da0201",
+	"yellow": "#f9ca32",
+	"green": "#338f5d",
+	"blue": "#4665b0",
+	"black": "#000",
+	"gray": "#7e7777",
+	"white": "#fff"
 },
 ```
 
 ## ACF Package
 ```php
-add_action('acf/input/admin_footer', [$this, 'colorPickerPalette']);
+add_action('acf/input/admin_footer', [$this, 'colorPalette']);
 
-public function colorPickerPalette()
+public function colorPalette()
 {
 
 	$settings = sht_theme()->getSettings();
@@ -47,9 +33,7 @@ public function colorPickerPalette()
 	$colors = [];
 
 	foreach ($settings['acf_colors'] as $color_key => $color) {
-		foreach (array_keys($color) as $variation_key) {
-			$colors[] = '"'.$color[$variation_key].'"';
-		}
+		$colors[] = '"'.$color.'"';
 	}
 
 	if (empty($colors)) {
@@ -57,14 +41,12 @@ public function colorPickerPalette()
 	}
 
 	printf(
-		'<script type="text/javascript">
-			(function($) {
-				acf.add_filter("color_picker_args", function( args, $field ){
-					args.palettes = [%s];
-					return args;
-				});
-			})(jQuery);
-		</script>',
+		'<script type="text/javascript">(function($) {
+			acf.add_filter("color_picker_args", function( args, $field ){
+				args.palettes = [%s];
+				return args;
+			});
+		})(jQuery);</script>',
 		implode(',', $colors)
 	);
 }
