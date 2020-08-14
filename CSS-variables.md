@@ -84,7 +84,7 @@ element, so they have to override the “standard” color.
 },
 ```
 
-## Fallback for IE11
+## CSS Variable support for oder browsers
 
 IE11 doesn't support CSS variables. In order to make them work, the JavaScript solution 
 provided by **css-vars-ponyfill** ([Github](https://github.com/jhildenbiddle/css-vars-ponyfill)) is 
