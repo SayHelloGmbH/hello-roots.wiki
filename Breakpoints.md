@@ -16,12 +16,12 @@ the standard CSS delivered for the Block Editor.
 
 The `for-screen-min` and `for-screen-max` mixins can be used to wrap CSS 
 definitions which only apply at the appropriate screen sizes. The codebase also 
-includes helper mixins (like `tablet` or `desktop`) which are shortcuts to the 
+includes helper mixins (like `tablet` or `laptop`) which are shortcuts to the 
 `for-screen-` mixins.
 
 ```scss
 .c-nav--mobile {
-	@include desktop {
+	@include laptop {
 		display: none;
 	}
 }
