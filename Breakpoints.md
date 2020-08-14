@@ -1,6 +1,7 @@
 Breakpoint sizes are defined with numeric pixel values in the [settings file](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json#L99) and can be adapted or extended 
 as required for each project. No CSS variables are created because they cannot 
-be used in @media queries.
+be used in `@media` queries and that is the only place where the breakpoint 
+values are used.
 
 The pixel values are converted to EM values by dividing them by 16(px). This is 
 in order to support accessibility settings in the visitor's browser and is 
