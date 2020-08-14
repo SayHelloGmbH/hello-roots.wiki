@@ -25,3 +25,7 @@ So that pixel values can easily be converted to REM values - and thereby support
 accessibility settings in the visitor's browser - the base value [`rem-base`](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json#L70) must be defined in the settings file. 
 The `rem-calc` function uses this value (e.g. 16) to convert the pixel value (e.g. 24px) 
 to a REM value (e.g. 1.5rem).
+
+When working on a site concept and design, the base font size of 16px should be 
+retained if possible, in order to simplify font sizing calculations and to avoid 
+potential conflicts between the base REM size and the text size in the content.
