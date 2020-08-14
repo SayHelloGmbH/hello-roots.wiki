@@ -83,3 +83,10 @@ element, so they have to override the “standard” color.
 	}
 },
 ```
+
+## Fallback for IE11
+
+IE11 doesn't support CSS variables. In order to make them work, the JavaScript solution 
+provided by **css-vars-ponyfill** ([Github](https://github.com/jhildenbiddle/css-vars-ponyfill)) is 
+included as an [NPM dependency](https://www.npmjs.com/package/css-vars-ponyfill). The code 
+is executed from within the compiled ui.js file by [this included snippet](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/scripts/ui/cssvars.js).
