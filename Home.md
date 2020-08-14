@@ -11,6 +11,7 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 * [[Gutenberg color palette]]
 * [[Custom ACF colors]]
 * [[Alignment constraint widths]]
+* [[Font sizes]]
 
 ## Techniques
 
