@@ -1,5 +1,7 @@
 Font sizes are defined in the [settings file](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json#L69) 
-and can be adapted or extended as required for each project.
+and can be adapted or extended as required for each project. These CSS variables 
+should be used wherever as possible, instead of using `rem-calc` for individual 
+font sizes in the codebase. This ensures a cleaner sizing logic and consistent results.
 
 CSS variables are automatically created with the appropriate values within the 
 [_____elements/_typography.scss](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_____elements/_typography.scss#L10) file. Numeric 
