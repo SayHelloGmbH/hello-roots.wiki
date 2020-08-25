@@ -5,6 +5,10 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 * [[Gutenberg]]
 * [[Translation in JavaScript]]
 
+## Packages
+
+* [Customizer support for Polylang](https://gist.github.com/markhowellsmead/7e3c298cfefc2f0572a7f2eb6afb5f43)
+
 ## Settings
 
 * [[CSS variables]]
