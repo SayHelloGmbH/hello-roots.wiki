@@ -12,6 +12,18 @@ based on the default font size in all modern browsers.
 `wordpress_medium` (783px) relate to the breakpoints used by WordPress Core and within 
 the standard CSS delivered for the Block Editor.
 
+## Constraints
+
+Blocks in the WordPress Block Editor can be set to a maximum width of "narrow" (usually 
+the standard value), "wide" or "full". The layout rules are implemented by using a 
+`max-width` on the element, which is set using a CSS variable like `--constraint-wide`.
+
+The values for each "constraint" are loaded from the `breakpoints` array in the JSON 
+settings file. Every entry in this array generates a CSS variable. The values are usually 
+pixel values, but strings like "100%" or "64rem" are also supported. Numeric values (but not 
+percentage values) are automatically converted to REM values, in order to support a visitor's 
+browser preferences for enlarged- or reduced-size text.
+
 ## The `breakpoint` mixin
 
 A mixin called `breakpoint` can be used to wrap CSS definitions which only apply at, 
