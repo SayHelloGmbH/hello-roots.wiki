@@ -12,27 +12,35 @@ based on the default font size in all modern browsers.
 `wordpress_medium` (783px) relate to the breakpoints used by WordPress Core and within 
 the standard CSS delivered for the Block Editor.
 
-## for-screen-min, for-screen-max
+## The `breakpoint` mixin
 
-The `for-screen-min` and `for-screen-max` mixins can be used to wrap CSS 
-definitions which only apply at the appropriate screen sizes. The codebase also 
-includes helper mixins (like `tablet` or `laptop`) which are shortcuts to the 
-`for-screen-` mixins.
+A mixin called `breakpoint` can be used to wrap CSS definitions which only apply at, 
+above or below the appropriate screen sizes. The standard usage is:
 
 ```scss
-.c-nav--mobile {
-	@include laptop {
-		display: none;
-	}
+@include breakpoint(tablet){
+	// Rules which are valid at the breakpoint 'tablet' and larger
+}
+@include breakpoint(tablet up){
+	// Rules which are valid at the breakpoint 'tablet' and larger
+}
+@include breakpoint(tablet down){
+	// Rules which are valid at the breakpoint 'tablet' and smaller
 }
 ```
 
-## breakpointPixels
+## `for-screen-min`, `for-screen-max`
 
-The [`breakpointPixels` function](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_______tools/mixins/_breakpoints.scss#L1) can be used as part of an unusual `@media` query. For example:
+The `for-screen-min` and `for-screen-max` mixins can be used to wrap CSS 
+definitions which only apply at the appropriate screen sizes. The codebase may 
+also include helper mixins (like `tablet` or `laptop`) which are shortcuts to the 
+`for-screen-` mixins. These mixins are retained from former versions of the code 
+base in order to maintain legacy understanding and support.
 
 ```scss
-@media screen and (min-width: #{breakpointPixels(tablet_width)}) and (max-height: #{breakpointPixels(tablet_height)}))  {
-	…
+.c-nav--mobile {
+	@include for-screen-min(tablet) {
+		display: none;
+	}
 }
 ```
