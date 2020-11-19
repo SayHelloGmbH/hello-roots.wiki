@@ -33,7 +33,8 @@ feature is in development.
 ### Small or large
 
 A Gutenberg script registers [additional, optional styles](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/gutenberg/block-styles/index.jsx) for `core/heading` blocks, which 
-allows the author to change the size of a subtitle.
+allows the author to change the size of a subtitle. This uses the CSS `calc()` function and 
+the CSS variables generated from the settings file.
 
 ## rem-calc
 
