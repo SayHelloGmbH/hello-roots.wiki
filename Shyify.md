@@ -6,5 +6,5 @@ to specifically define where a long word may be broken.
 
 ## Examples
 
-* Daten~schutz~erklärung
-* Rindfleisch~etikettierungs~überwachungs~aufgaben~übertragungs~gesetz
+* `Daten~schutz~erklärung`
+* `Rindfleisch~etikettierungs~überwachungs~aufgaben~übertragungs~gesetz`
