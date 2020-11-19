@@ -15,7 +15,7 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 * [[CSS variables]]
 * [[Gutenberg color palette]]
 * [[Custom ACF colors]]
-* [[Breakpoints / constraints / alignment]]
+* [[Breakpoints / constraints / alignment|Breakpoints]]
 * [[Font sizes]]
 
 ## Techniques
