@@ -20,12 +20,27 @@ file. Numeric values will be converted to REM values automatically, using the [S
 --font-size-xlarge: 1.5rem;
 ```
 
+## Heading sizes
+
+The initial version of this Theme contains hierarchical size values for H1-H6 in 
+the [settings file](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json), 
+which are added to the CSS file as CSS variables. These values are then applied to 
+the elements in the [typography SCSS](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_____elements/_typography.scss#L198) file.
+
+The current version does not allow different sizes at different breakpoints. This 
+feature is in development.
+
+### Small or large
+
+A Gutenberg script registers [additional, optional styles](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/gutenberg/block-styles/index.jsx) for `core/heading` blocks, which 
+allows the author to change the size of a subtitle.
+
 ## rem-calc
 
 So that pixel values can easily be converted to REM values - and thereby support 
-accessibility settings in the visitor's browser - the base value [`rem-base`](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json#L70) must be defined in the settings file. 
-The `rem-calc` function uses this value (e.g. 16) to convert the pixel value (e.g. 24px) 
-to a REM value (e.g. 1.5rem).
+accessibility settings in the visitor's browser - the base value `rem-base` must be 
+defined in the settings file. The `rem-calc` function uses this value (e.g. 16) 
+to convert the pixel value (e.g. 24px) to a REM value (e.g. 1.5rem).
 
 When working on a site concept and design, the base font size of 16px should be 
 retained if possible, in order to simplify font sizing calculations and to avoid 
