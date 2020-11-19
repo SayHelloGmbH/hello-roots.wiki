@@ -30,7 +30,7 @@ the elements in the [typography SCSS](https://github.com/SayHelloGmbH/hello-root
 The current version does not allow different sizes at different breakpoints. This 
 feature is in development.
 
-### Small or large
+### Small or large
 
 A Gutenberg script registers [additional, optional styles](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/gutenberg/block-styles/index.jsx) for `core/heading` blocks, which 
 allows the author to change the size of a subtitle.
