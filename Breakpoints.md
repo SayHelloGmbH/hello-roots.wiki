@@ -12,7 +12,7 @@ based on the default font size in all modern browsers.
 (783px) relate to the breakpoints used by WordPress Core and within 
 the standard CSS delivered for the Block Editor.
 
-## Constraints
+## Constraints, `.alignwide` and `.alignfull`
 
 Blocks in the WordPress Block Editor can be set to a maximum width of "narrow" (usually 
 the standard value), "wide" or "full". The layout rules are implemented by using a 
