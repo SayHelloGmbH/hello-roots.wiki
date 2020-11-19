@@ -21,9 +21,11 @@ the standard value), "wide" or "full". The layout rules are implemented by using
 The values for each "constraint" are [created during the CSS build](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_trumps/_breakpoints.scss) from the `breakpoints` 
 array in the JSON settings file. Every entry in this array generates a CSS variable. 
 The values are usually pixel values, but strings like "100%" or "64rem" are also 
-supported. Numeric values (but not percentage values) are automatically converted 
-to REM values, in order to support a visitor's browser preferences for enlarged or 
-reduced-size text. This 
+supported.
+
+Numeric values (but not percentage values) are automatically converted to REM values, 
+in order to support a visitor's browser preferences for enlarged or reduced-size text. 
+This calculation is based on the value of [rem-base in the settings file](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json#L64).
 
 ## The `breakpoint` mixin
 
