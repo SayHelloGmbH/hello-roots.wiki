@@ -44,9 +44,9 @@ above or below the appropriate screen sizes. The standard usage is:
 }
 ```
 
-## `for-screen-min`, `for-screen-max`
+## `for-screen-min`, `for-screen-max`, `for-screen`
 
-The `for-screen-min` and `for-screen-max` mixins can be used to wrap CSS 
+The `for-screen-min`, `for-screen-max` and  `for-screen` mixins can be used to wrap CSS 
 definitions which only apply at the appropriate screen sizes. The codebase may 
 also include helper mixins (like `tablet` or `laptop`) which are shortcuts to the 
 `for-screen-` mixins. These mixins are retained from former versions of the code 
