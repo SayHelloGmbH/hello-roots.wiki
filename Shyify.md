@@ -4,7 +4,9 @@ with `&shy;`. The shy character is an invisible HTML character which automatical
 into a hyphen when a word needs to be split and wrapped onto a new line. This allows an author 
 to specifically define where a long word may be broken.
 
+See the code for details of which strings will be parsed by this function.
+
 ## Examples
 
-* `Daten~schutz~erklärung`
-* `Rindfleisch~etikettierungs~überwachungs~aufgaben~übertragungs~gesetz`
+* `Datenschutz~erklärung`
+* `Kraftfahrzeug-~Haftpflicht~versicherung`
