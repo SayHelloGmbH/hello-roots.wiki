@@ -3,14 +3,15 @@ and can be adapted or extended as required for each project. These CSS variables
 should be used wherever possible, instead of using `rem-calc` for individual 
 font sizes in the codebase. This ensures a cleaner sizing logic and consistent results.
 
-CSS variables are automatically created with the appropriate values within the 
-[_____elements/_typography.scss](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_____elements/_typography.scss#L10) file. Numeric 
-values will be converted to REM values automatically, using the [SCSS function `rem-calc`](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_______tools/mixins/_typography.scss#L6).
+CSS variables are automatically created from the values in the [settings file](https://github.com/SayHelloGmbH/hello-roots/blob/master/assets/settings.json). This 
+calculation takes place within the 
+[_typography.scss](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_____elements/_typography.scss) 
+file. Numeric values will be converted to REM values automatically, using the [SCSS function `rem-calc`](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_______tools/mixins/_typography.scss#L6).
 
 ## Standard values
 
 ```css
---font-size-rem-base: 1rem;
+--font-size-rem-base: 16px;
 --font-size-xsmall: 0.75rem;
 --font-size-small: 0.875rem;
 --font-size-regular: 1rem;
