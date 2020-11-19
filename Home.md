@@ -3,6 +3,7 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 ## Features
 
 * [[Gutenberg]]
+* [[Shyify]] - allows authors to manually split words according to typographic principles using a placeholder character.
 * [[Translation in JavaScript]]
 
 ## Packages
