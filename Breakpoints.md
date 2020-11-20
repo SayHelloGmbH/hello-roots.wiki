@@ -44,6 +44,20 @@ above or below the appropriate screen sizes. The standard usage is:
 }
 ```
 
+A more complex example, which allows the combination of multiple breakpoints.
+
+```scss
+.wp-block-column {
+	@include breakpoint(wordpress_small up) {
+		@include breakpoint(wordpress_medium down) {
+			&:nth-child(2n) {
+				margin-left: var(--column-grid-gap);
+			}
+		}
+	}
+}
+```
+
 ## `for-screen-min`, `for-screen-max`, `for-screen`
 
 The `for-screen-min`, `for-screen-max` and  `for-screen` mixins can be used to wrap CSS 
