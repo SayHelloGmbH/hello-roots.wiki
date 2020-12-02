@@ -31,4 +31,4 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 
 ## Blocks
 
-* [Accordion|https://github.com/SayHelloGmbH/Gutenberg/tree/master/blocks/accordion]
+* [Accordion](https://github.com/SayHelloGmbH/Gutenberg/tree/master/blocks/accordion)
