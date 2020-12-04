@@ -18,11 +18,12 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 * [[Breakpoints / constraints / alignment|Breakpoints]]
 * [[Font sizes]]
 
-## Techniques
+## Techniques and Features
 
 * [[CSS]]
 * [[LazyImage]]
 * [[Multilingual Theme Options with ACF]]
+* SVG support and sanitisation was formerly handled directly by the Theme. This feature was removed in 2020 in favour of https://wordpress.org/plugins/safe-svg/.
 
 ## Gulp Tasks
 
