@@ -35,7 +35,7 @@ To programmatically remove a variation from a block type, use `unregisterBlockVa
 
 If you want to block all embeds, then use `unregisterBlockType` to remove `core/embed`.
 
-#### Get all block variations
+#### Get all block variations
 
 ```jsx
 import { getBlockVariations } from '@wordpress/blocks';
