@@ -37,7 +37,13 @@ console.log(getBlockTypes());
 
 ### Block Variations
 
-Some core Blocks contain Variations: for example, the embed blocks like _Twitter_ and _YouTube_ are all variations of the `core/embed` block, and the `core/social-link` block contains variations like _Facebook_, `YouTube` or even `Amazon`. To remove these options, use `unregisterBlockVariation('core/embed', 'animoto');`
+Some core Blocks contain Variations: for example, the embed blocks like _Twitter_ and _YouTube_ are all variations of the `core/embed` block, and the `core/social-link` block contains variations like _Facebook_, `YouTube` or even `Amazon`.
+
+To programmatically remove a variation from a block type, use `unregisterBlockVariation('core/embed', 'animoto');`.
+
+**Important note**: removing a block variation from `core/embed` will **not** disallow embedding of that type. It only removes the block variation from the block editor. The base function in `core/embed` will convert **any URL** it understands using [oEmbed](https://wordpress.org/support/article/embeds/).
+
+If you want to block all embeds, then use `unregisterBlockType` to remove `core/embed`.
 
 #### Get all block variations
 
