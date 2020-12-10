@@ -6,7 +6,9 @@ This Theme supports the WordPress Gutenberg Editor and comes with a pre-defined 
 
 ## Block Variations
 
-The Gutenberg Editor allows us to register custom Block Styles for a particular Block. A Block Variation allows us to add other variations on a Block, in which the default settings are different from the regular Block. For example, the `core/heading` Block's standard `level` is 2; we can create a Block Variation of core/heading called “Heading H3”, in which the standard `level` is 3. This is still a `core/heading` block, with all the usual options, but one which starts out as an H3, not an H2. 
+The Gutenberg Editor allows us to register custom Block Styles for a particular Block. A Block Variation allows us to add other variations on a Block, in which the default settings are different.
+
+For example, `core/heading`'s standard `level` is 2. We can create a Block Variation called “Heading H3”, in which the standard `level` is 3. This is still a `core/heading` block, with all the usual options, but one which starts out as an `H3`, not an `H2`. 
 
 Using the regular block, we look for “Heading” in the Block Editor. Using a series of Block Variations, we could allow the user to use the keyboard-entry method e.g. `/h3`, which would add a core/heading Block with the `level` pre-set at 3. Not necessary, but handy for users who prefer using the keyboard to write their content.
 
