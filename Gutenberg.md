@@ -14,3 +14,12 @@ There are two arrays because you may want to have colours defined in the Theme C
 
 [View CSS generation code](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/styles/_____generic/_colors.scss)
 
+## Block Variations
+
+The Gutenberg Editor allows us to register custom Block Styles for a particular Block. A Block Variation allows us to add other variations on a Block, in which the default settings are different from the regular Block. For example, the `core/heading` Block's standard `level` is 2; we can create a Block Variation of core/heading called “Heading H3”, in which the standard `level` is 3. This is still a `core/heading` block, with all the usual options, but one which starts out as an H3, not an H2. 
+
+A full article about this technique is online at [CSS Tricks](https://css-tricks.com/how-to-use-block-variations-in-wordpress/).
+
+## unregisterBlockType and unregisterBlockVariation
+
+For some projects, it may make sense to completely remove some Block Types from the Theme altogether, in order to simplify the editorial process. For the simple removal of a Block Type, use unregisterBlockType, as shown in [this code example](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/gutenberg/unregister-block-type/index.jsx).
