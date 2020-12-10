@@ -31,7 +31,7 @@ Some core Blocks contain Variations: for example, the embed blocks like _Twitter
 
 To programmatically remove a variation from a block type, use `unregisterBlockVariation('core/embed', 'animoto');`.
 
-**Important note**: removing a block variation from `core/embed` will **not** disallow embedding of that type. It only removes the block variation from the block editor. The base function in `core/embed` will convert **any URL** it understands using [oEmbed](https://wordpress.org/support/article/embeds/). If you need to retain support for some embeds but explicitly block others, then you can use the [wp_oembed_remove_provider](https://developer.wordpress.org/reference/functions/wp_oembed_remove_provider/) function in PHP.
+**Important note**: removing a block variation from `core/embed` will **not** disallow embedding of that type. It only removes the block variation from the block editor. The base function in `core/embed` will convert **any URL** it understands using [oEmbed](https://wordpress.org/support/article/embeds/). If you need to retain support for some embeds but explicitly block others, then you can use the `[wp_oembed_remove_provider](https://developer.wordpress.org/reference/functions/wp_oembed_remove_provider/)` function in PHP.
 
 If you want to block all embeds, then use `unregisterBlockType` to remove `core/embed`.
 
