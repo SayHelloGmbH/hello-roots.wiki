@@ -1,5 +1,6 @@
-If you need to integrate Preact files to the project, the process is relatively simple. In order to allow 
-multiple separate compiled scripts to access the Preact framework scripts, we enqueue 
+If you need to integrate Preact files to the project, the process is relatively simple. 
+
+In order to allow multiple separate compiled scripts to access the Preact framework scripts, we enqueue the master framework scripts directly. Therefore, the generated JavaScript files are much smaller.
 
 ## Enqueue Preact master framework files
 
