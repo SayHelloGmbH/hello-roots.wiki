@@ -43,8 +43,8 @@ This file will load the individual script files based on whether there is an app
 
 ```javascript
 if (document.querySelector('#preact_like')) {
-    const like_button = document.createElement('script');
-    like_button.setAttribute('src', sht_preact_data.directory_uri + '/assets/preact/like.min.js');
-    document.head.appendChild(like_button);
+    const like_button_script = document.createElement('script');
+    like_button_script.setAttribute('src', sht_preact_data.directory_uri + '/assets/preact/like.min.js');
+    document.head.appendChild(like_button_script);
 }
 ```
