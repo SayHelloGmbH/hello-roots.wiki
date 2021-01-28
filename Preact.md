@@ -17,9 +17,10 @@ wp_enqueue_script('preact-compat', get_template_directory_uri() . '/assets/plugi
 ## Gulp Task 
 
 * Duplicate the _.build/gulp/task-scripts.js_ file as _.build/gulp/task-preact.js_.
-* Add `react: 'preactCompat'` and `'react-dom': 'preactCompat'` to the set of `externals` in the `gulpWebpack` pipe configuration. This tells Webpack that when we refer React, we mean Preact. Defining these as external dependencies tells Webpack that we don't need to install the preact dependencies, because they're being linked directly (using the `wp_enqueue_script`) calls above.
+* Add `react: 'preactCompat'` and `'react-dom': 'preactCompat'` to the set of `externals` in the `gulpWebpack` pipe configuration. This tells Webpack that when we refer React, we mean Preact. 
+* Defining these as external dependencies tells Webpack that we don't need to install the preact dependencies, because they're being linked directly (using the `wp_enqueue_script` calls above).
 * Change the paths in this task file from `${config.assetsBuild}scripts/*` to `${config.assetsBuild}preact/*`.
-* Duplicate the `script` tasks in _gulpfile.babel.js_ and rename them using `preact` instead.
+* Duplicate the `script` tasks in _gulpfile.babel.js_ and change them to reference the `preact` folder.
 * The Gulp task will watch the _.build/assets/preact_ folder for any changes and build the scripts to the _assets/preact_ folder.
 
 Each folder inside _.build/assets/preact_ containing an index.js file will generate its own output file. E.g. _.build/assets/preact/loader/index.js_ will generate _assets/preact/loader.min.js_
