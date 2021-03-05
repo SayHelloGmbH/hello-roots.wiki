@@ -50,9 +50,17 @@ if ($acf_image = get_field('image', $post_id) {
 
 _TLDR; ls_sizes for breakpoints, add_image_size for image formats (incl. crop)_
 
-**The default `srcset` will contain all available default image sizes. Using `LazyImage` will add more sizes. Therefore, set the standard `post_thumbnail`, `medium` and `large` sizes before adding your custom sizes.**
+**The default `srcset` will contain all available default image sizes. Using `LazyImage` will add more sizes. Therefore, set the standard `post_thumbnail`, `medium` and `large` sizes in WordPress Admin before adding your custom sizes.**
 
 Calling a size from Gutenberg using an un-cropped image size - e.g. `medium` - will still deliver **all sizes** up to the full resolution, not just sizes smaller than the one defined by `medium`.
+
+By default, the srcset in the generated HTML will include the original image (i.e. full resolution). To exclude this, use the 'sht/lazyimage/include_original' filter and return false.
+
+```php
+add_filter('sht/lazyimage/include_original', function () {
+	return false;
+});
+```
 
 ### Defining sizes
 
