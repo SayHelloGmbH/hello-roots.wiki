@@ -54,7 +54,9 @@ _TLDR; ls_sizes for breakpoints, add_image_size for image formats (incl. crop)_
 
 Calling a size from Gutenberg using an un-cropped image size - e.g. `medium` - will still deliver **all sizes** up to the full resolution, not just sizes smaller than the one defined by `medium`.
 
-By default, the srcset in the generated HTML will include the original image (i.e. full resolution). To exclude this, use the 'sht/lazyimage/include_original' filter and return false.
+### Exclude original image from srcset
+
+By default, the `srcset` in the generated HTML will include the original image (i.e. full resolution). To exclude this, use the `'sht/lazyimage/include_original'` filter and return false.
 
 ```php
 add_filter('sht/lazyimage/include_original', function () {
