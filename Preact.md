@@ -48,3 +48,11 @@ if (document.querySelector('#preact_like')) {
     document.head.appendChild(like_button_script);
 }
 ```
+
+## Internet Explorer 11
+
+Shudder.
+
+We may need to add polyfills if everything is to work properly in IE11. Luckily, we can use Polyfill.io instead of bloating our code; a service which automatically delivers a polyfill script to the browser containing the polyfills it needs.
+
+* https://polyfill.io/v3/url-builder/
