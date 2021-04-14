@@ -22,3 +22,4 @@ The Webpack build process uses `wp.i18n` as an external dependency, which ensure
 
 * [Gutenberg Blöcke übersetzen](https://krautpress.de/2020/gutenberg-bloecke-uebersetzen/)
 * [Webpack dependency extraction plugin](https://github.com/WordPress/gutenberg/tree/master/packages/dependency-extraction-webpack-plugin) - recommended by Pascal Birchler, for future implementation.
+* [“Uncaught Error: Maximum function nesting level of '256' reached, aborting”](https://github.com/markhowellsmead/helpers/wiki/Gutenberg#error-with-wp-i18n-make-pot)
