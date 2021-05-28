@@ -6,7 +6,7 @@ Using the plugin [Loco Translate](https://wordpress.org/plugins/loco-translate/)
 
 ## Translations in JavaScript
 
-Add the suffix entry `js min.js` to the Loco Translate settings. When you save a .po language file through the Loco Translate interface, this will then create the JSON files which allow the translations to work. These JSON files are then loaded on the frontend of the website using the `wp_set_script_translations` function in the Gutenberg Package.
+Add the suffix entry `js min.js` to the Loco Translate settings. When you save a .po language file through the Loco Translate interface, this will then create the JSON files which allow the translations to work in JavaScript. These JSON files are then loaded on the frontend of the website using the `wp_set_script_translations` function in the Gutenberg Package.
 
 ## Important
 
