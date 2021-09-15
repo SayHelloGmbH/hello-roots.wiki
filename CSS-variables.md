@@ -4,9 +4,11 @@ The SCSS compilation process reads in the colors defined in the [settings file](
 
 ### Theme colors
 
-The colors from `theme_colors` generate CSS variables (like `--color-red`) for use when programming the CSS. Colors which 
-are provided by WordPress Core (since 5.8 via _theme.json_) are accessible as e.g. `--wp--preset--color--primary`. The values 
-for these colors - which must be defined in the _theme.json_ file - are loaded as [Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) by WordPress Core in the `head`of the page.
+The colors from `theme_colors` generate CSS variables (like `--color-red`) for use when programming the CSS. 
+
+### Gutenberg colors
+
+Colors which are provided by WordPress Core (since 5.8 via _theme.json_) are accessible as e.g. `--wp--preset--color--primary`. The values for these colors - which must be defined in the _theme.json_ file - are loaded as [Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) by WordPress Core in the `head`of the page.
 
 ## CSS Custom Property support for older browsers
 
