@@ -1,0 +1,1 @@
+The Gutenberg color palette is managed using the [theme.json](https://developer.wordpress.org/block-editor/how-to-guides/themes/theme-json/) functionality which was introduced to WordPress Core in version 5.8. Variables are created by WordPress Core using keys like `--wp--preset--color--primary`.
