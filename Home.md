@@ -17,6 +17,7 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 * [[Custom ACF colors]]
 * [[Breakpoints / constraints / alignment|Breakpoints]]
 * [[Font sizes]]
+* [[Full-site editing]] (and theme.json)
 
 ## Techniques and Features
 
