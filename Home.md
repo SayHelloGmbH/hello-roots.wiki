@@ -31,7 +31,3 @@ Welcome to the hello-roots wiki! This documentation explains some of the concept
 * [[Modernizr]]
 * [[Preact]]
 * [[Serve]]
-
-## Blocks
-
-* [Accordion](https://github.com/SayHelloGmbH/Gutenberg/tree/master/blocks/accordion)
