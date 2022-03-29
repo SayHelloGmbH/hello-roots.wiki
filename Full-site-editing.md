@@ -23,6 +23,13 @@ for the official documentation.
 
 ## HTML structure
 
+    .wp-site-blocks
+      .c-masthead
+      .c-main
+        .c-article__header
+        .c-article__content
+      .c-footer
+
 ### Template parts
 
 By default, WordPress wraps full-site-editing template parts with a `div`. The [code in the Theme](https://github.com/SayHelloGmbH/hello-roots/blob/master/src/Block/TemplatePart.php#L27) removes this element, in order to maintain a clean HTML structure. If a template part needs to contain a wrapper with a specific class name, this should be applied using a group block inside the template part file. (e.g. the [masthead](https://github.com/SayHelloGmbH/hello-roots/blob/master/parts/header.html).)
