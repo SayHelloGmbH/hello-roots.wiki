@@ -20,3 +20,9 @@ controlled through the theme.json file in the Theme root folder. The Hello Roots
 of the WordPress Core tech.; see [fullsiteediting.com](https://fullsiteediting.com/lessons/creating-theme-json/) for a walk-through 
 of how to use theme.json and [the block editor how-to guide](https://developer.wordpress.org/block-editor/how-to-guides/themes/theme-json/) 
 for the official documentation.
+
+## HTML structure
+
+### Template parts
+
+By default, WordPress wraps full-site-editing template parts with a `div`. The [code in the Theme](https://github.com/SayHelloGmbH/hello-roots/blob/master/src/Block/TemplatePart.php#L27) removes this element, in order to maintain a clean HTML structure. If a template part needs to contain a wrapper with a specific class name, this should be applied using a group block inside the template part file. (e.g. the [masthead](https://github.com/SayHelloGmbH/hello-roots/blob/master/parts/header.html).)
