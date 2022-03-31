@@ -1,4 +1,6 @@
-Full-site editing was introduced to WordPress in version 5.9 on 25th January 2022. Hello Roots was updated in advance to prepare for the new version, and several changes were made. One of the main changes was the introduction of full support for theme.json; the control file in which many settings are now added and controlled.
+Full-site editing was introduced to WordPress in version 5.9 on 25th January 2022 and Hello Roots was updated in order support this new functionality. One of the main changes was the introduction of full support for theme.json; the control file in which many settings are now added and controlled.
+
+**Hello Roots is prepared for use with full-site editing. It doesn't currently work as a theme basis which excludes full-site editing.**
 
 The documentation for Full-Site-Editing are in the project's [README file](https://github.com/SayHelloGmbH/hello-roots#full-site-editing).
 
