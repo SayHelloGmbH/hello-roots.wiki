@@ -2,6 +2,8 @@ The `LazyImage` class creates images in a range of resolutions and loads the app
 
 It automatically generates all of the necessary images on the first page request, if they don't already exist, so make sure that you view the page before publishing it for the first time.
 
+**Using LazyImage for a large number of images on a page - or for a number of fullscreen images - is not recommended. Amongst others, Firefox quickly runs into memory problems in such instances.**
+
 ## Generated HTML
 
 If you want a complete HTML snippet including responsive background images, use `$image = $image_object->get_image(true);` (passing `true` as an attribute) in the examples below.
