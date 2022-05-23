@@ -18,7 +18,7 @@ A full article about this technique is online at [CSS Tricks](https://css-tricks
 
 ### Block Types
 
-For some projects, it may make sense to completely remove some Block Types from the Theme altogether, in order to simplify the editorial process. For the simple removal of a Block Type, use `unregisterBlockType`, as shown in [this code example](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/gutenberg/unregister-block-type/index.jsx).
+For some projects, it may make sense to completely remove some Block Types from the Theme altogether, in order to simplify the editorial process. For the simple removal of a Block Type, use `unregisterBlockType`, as shown in [this code example](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/gutenberg/unregister-block-type/index.js).
 
 #### Get all block types
 
