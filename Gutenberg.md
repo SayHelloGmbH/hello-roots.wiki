@@ -18,7 +18,9 @@ A full article about this technique is online at [CSS Tricks](https://css-tricks
 
 ### Block Types
 
-For some projects, it may make sense to completely remove some Block Types from the Theme altogether, in order to simplify the editorial process. For the simple removal of a Block Type, use `unregisterBlockType`, as shown in [this code example](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/gutenberg/unregister-block-type/index.js).
+For some projects, it may make sense to completely remove some Block Types from the Theme altogether, in order to simplify the editorial process. For the simple removal of a Block Type, use `unregisterBlockType`, as shown in [this code example](https://github.com/SayHelloGmbH/hello-roots/blob/master/.build/assets/gutenberg/unregister-block-type/index.js). 
+
+Note the special forced dependency definition [in this commit](https://github.com/SayHelloGmbH/hello-roots/commit/446481d5c029e12a2eec3e6104c712436048ce49) which is required in order to get `domReady` working.
 
 #### Get all block types
 
